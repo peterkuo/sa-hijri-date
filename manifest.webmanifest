@@ -1,6 +1,6 @@
 {
-  "name": "sa-hijri-date",
-  "short_name": "sa-hijri-date",
+  "name": "Saudi Hijri & Gregorian",
+  "short_name": "Saudi Hijri",
   "lang": "en",
   "start_url": "./",
   "scope": "./",
